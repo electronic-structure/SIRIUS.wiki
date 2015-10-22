@@ -1,3 +1,0 @@
-Welcome to the SIRIUS wiki!
-
-Formula <math> \phi = \pi </math>
