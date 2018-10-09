@@ -41,3 +41,4 @@ cmake ../ -DUSE_CUDA=1 -DGPU_MODEL='P100' -DUSE_MAGMA=1 -DBUILD_TESTS=1 -DCMAKE_
 make
 make install 
 ```
+This will install SIRIUS to `$HOME/local/sirius`
