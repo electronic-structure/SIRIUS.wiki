@@ -1,4 +1,4 @@
-# Compile with Intel
+## Compile with Intel
 ```console
 module swap PrgEnv-cray PrgEnv-intel
 module unload cray-libsci
