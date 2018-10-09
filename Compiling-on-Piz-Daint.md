@@ -29,3 +29,11 @@ module load spglib/1.10.3-CrayIntel-17.08
 module unload cray-libsci/17.06.1
 module unload perftools-base/6.5.1
 ```
+Clone, configure, make and install:
+```console
+git clone https://github.com/electronic-structure/SIRIUS.git
+cd SIRIUS
+mkdir _build
+cd _build
+cmake ../ -DUSE_CUDA=1 -DGPU_MODEL='P100' -DUSE_MAGMA -DBUILD_TESTS=1 -DCMAKE_INSTALL_PREFIX=$HOME/local/sirius -DUSE_SCALAPACK=1 -DUSE_MKL=1 
+```
