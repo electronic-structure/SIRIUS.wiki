@@ -42,3 +42,10 @@ make -j 12
 make install 
 ```
 This will install SIRIUS to `$HOME/local/sirius`
+
+Now the QE part. Clone the repository
+```bash
+git clone https://github.com/electronic-structure/q-e-sirius.git
+cd q-e-sirius
+git checkout qe-6.3-backports-sirius
+```
