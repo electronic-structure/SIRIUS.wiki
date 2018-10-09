@@ -29,6 +29,7 @@ module load magma/2.4.0-CrayIntel-17.08-cuda-8.0
 module load spglib/1.10.3-CrayIntel-17.08
 module unload cray-libsci/17.06.1
 module unload perftools-base/6.5.1
+module load CMake/3.11.4
 ```
 Clone, configure, make and install:
 ```bash
@@ -36,7 +37,7 @@ git clone https://github.com/electronic-structure/SIRIUS.git
 cd SIRIUS
 mkdir _build
 cd _build
-cmake ../ -DUSE_CUDA=1 -DGPU_MODEL='P100' -DUSE_MAGMA -DBUILD_TESTS=1 -DCMAKE_INSTALL_PREFIX=$HOME/local/sirius -DUSE_SCALAPACK=1 -DUSE_MKL=1
+cmake ../ -DUSE_CUDA=1 -DGPU_MODEL='P100' -DUSE_MAGMA=1 -DBUILD_TESTS=1 -DCMAKE_INSTALL_PREFIX=$HOME/local/sirius -DUSE_SCALAPACK=1 -DUSE_MKL=1
 make
 make install 
 ```
