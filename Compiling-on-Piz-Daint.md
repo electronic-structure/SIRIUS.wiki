@@ -20,7 +20,12 @@ eb spglib-1.10.3-CrayIntel-17.08.eb -r
 eb libxc-4.2.3-CrayIntel-17.08.eb -r
 eb magma-2.4.0-CrayIntel-17.08-cuda-8.0.eb -r
 ```
-Load modules:
+Load and unload modules:
 ```console
 module load GSL/2.4-CrayIntel-17.08
+module load libxc/4.2.3-CrayIntel-17.08
+module load magma/2.4.0-CrayIntel-17.08-cuda-8.0
+module load spglib/1.10.3-CrayIntel-17.08
+module unload cray-libsci/17.06.1
+module unload perftools-base/6.5.1
 ```
