@@ -1,6 +1,6 @@
 ## Compile with Intel
 Configure the program environment
-```console
+```bash
 module swap PrgEnv-cray PrgEnv-intel
 module unload cray-libsci
 module load cray-hdf5
