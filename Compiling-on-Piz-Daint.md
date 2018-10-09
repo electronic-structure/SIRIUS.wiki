@@ -13,3 +13,12 @@ Load the EasyBuild infrastructure
 module load daint-gpu
 module load EasyBuild-custom/cscs
 ```
+
+Build necessary modules
+```console
+eb GSL/2.4-CrayIntel-17.08 -r
+```
+or load them
+```console
+module load GSL/2.4-CrayIntel-17.08
+```
