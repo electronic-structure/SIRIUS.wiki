@@ -38,7 +38,7 @@ cd SIRIUS
 mkdir _build
 cd _build
 cmake ../ -DUSE_CUDA=1 -DGPU_MODEL='P100' -DUSE_MAGMA=1 -DBUILD_TESTS=1 -DCMAKE_INSTALL_PREFIX=$HOME/local/sirius -DUSE_SCALAPACK=1 -DUSE_MKL=1
-make
+make -j 12
 make install 
 ```
 This will install SIRIUS to `$HOME/local/sirius`
