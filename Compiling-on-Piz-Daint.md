@@ -17,7 +17,7 @@ module load EasyBuild-custom/cscs
 Pre-build necessary modules once:
 ```console
 eb spglib-1.10.3-CrayIntel-17.08.eb -r
-eb libxc-3.0.0-CrayIntel-17.08.eb -r
+eb  libxc-4.2.3-CrayIntel-17.08.eb -r
 eb magma-2.4.0-CrayIntel-17.08-cuda-8.0.eb -r
 ```
 Load modules:
