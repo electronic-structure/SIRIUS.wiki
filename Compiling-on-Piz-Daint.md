@@ -43,9 +43,10 @@ make install
 ```
 This will install SIRIUS to `$HOME/local/sirius`
 
-Now the QE part. Clone the repository
+Now the QE part:
 ```bash
 git clone https://github.com/electronic-structure/q-e-sirius.git
 cd q-e-sirius
 git checkout qe-6.3-backports-sirius
+CC=cc FC=ftn LIBS="-L$HOME/local/sirius/lib -lsirius_f -lsirius_cu -lxc -lsymspg -lgsl -lmagma_sparse -lmagma -lcufft -lcublas -L$MKLROOT/lib/intel64 -lmkl_scalapack_lp64 -lmkl_intel_lp64 -lmkl_intel_thread -lmkl_core -lmkl_blacs_intelmpi_lp64 -lpthread -lstdc++ -ldl -qopenmp" LDFLAGS=$LIBS LD_LIBS=$LIBS ./configure ARCH=crayxt --enable-openmp --enable-parallel --with-scalapack --disable-xml
 ```
