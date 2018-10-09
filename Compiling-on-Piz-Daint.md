@@ -14,11 +14,13 @@ module load daint-gpu
 module load EasyBuild-custom/cscs
 ```
 
-Build necessary modules
+Pre-build necessary modules once:
 ```console
-eb GSL/2.4-CrayIntel-17.08 -r
+eb spglib-1.10.3-CrayIntel-17.08.eb -r
+eb libxc-3.0.0-CrayIntel-17.08.eb -r
+eb magma-2.4.0-CrayIntel-17.08-cuda-8.0.eb -r
 ```
-or load them
+Load modules:
 ```console
 module load GSL/2.4-CrayIntel-17.08
 ```
