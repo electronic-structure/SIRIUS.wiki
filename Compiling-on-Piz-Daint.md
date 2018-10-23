@@ -17,19 +17,19 @@ module load EasyBuild-custom/cscs
 
 Pre-build necessary modules once:
 ```bash
-eb spglib-1.10.3-CrayIntel-17.08.eb -r
-eb libxc-4.2.3-CrayIntel-17.08.eb -r
-eb magma-2.4.0-CrayIntel-17.08-cuda-8.0.eb -r
+eb spglib-1.10.4-CrayIntel-18.08.eb -r
+eb libxc-4.2.3-CrayIntel-18.08.eb -r
+eb magma-2.4.0-CrayIntel-18.08-cuda-9.1.eb -r
 ```
 Load and unload modules:
 ```bash
-module load GSL/2.4-CrayIntel-17.08
-module load libxc/4.2.3-CrayIntel-17.08
-module load magma/2.4.0-CrayIntel-17.08-cuda-8.0
-module load spglib/1.10.3-CrayIntel-17.08
-module unload cray-libsci/17.06.1
-module unload perftools-base/6.5.1
-module load CMake/3.11.4
+module load GSL/2.5-CrayIntel-18.08
+module load libxc/4.2.3-CrayIntel-18.08
+module load magma/2.4.0-CrayIntel-18.08-cuda-9.1
+module load spglib/1.10.4-CrayIntel-18.08
+module unload cray-libsci
+module unload perftools-base
+module load CMake/3.12.0
 ```
 Clone, configure, make and install:
 ```bash
