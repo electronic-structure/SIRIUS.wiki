@@ -1,3 +1,31 @@
+We use EasyBuild to compile libraries and software at CSCS. See also the [CSCS EasyBuild Documentation](https://user.cscs.ch/computing/compilation/easybuild/).
+
+## Build with GNU programming environment
+Fist, you need to build and load the necessary modules:
+```bash
+module swap PrgEnv-cray PrgEnv-gnu
+module load cray-hdf5
+module load cudatoolkit
+module load intel
+
+module load daint-gpu
+module load EasyBuild-custom/cscs
+
+module load GSL/2.5-CrayGNU-19.10
+module load libxc/4.3.4-CrayGNU-19.10
+module load magma/2.5.2-CrayGNU-19.10-cuda-10.1-mkl
+module load spglib/1.14.1-CrayGNU-19.10
+module load SpFFT/0.9.10-CrayGNU-19.10-cuda-10.1-mkl
+
+module load CMake/3.14.5
+module load cray-python/3.6.5.7
+module unload cray-libsci
+module unload cray-libsci_acc
+module unload perftools-base
+```
+
+
+
 ## Compile with Intel
 Configure the program environment
 ```bash
