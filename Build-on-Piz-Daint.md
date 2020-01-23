@@ -3,6 +3,13 @@ We use EasyBuild to compile libraries and software at CSCS. See also the [CSCS E
 ## Build with GNU programming environment
 Fist, you need to build and load the necessary modules:
 ```bash
+module load daint-gpu
+module load EasyBuild-custom/cscs
+
+eb GSL-2.5-CrayGNU-19.10.eb -r
+```
+and then
+```bash
 module swap PrgEnv-cray PrgEnv-gnu
 module load cray-hdf5
 module load cudatoolkit
