@@ -7,6 +7,8 @@ module load daint-gpu
 module load EasyBuild-custom/cscs
 
 eb GSL-2.5-CrayGNU-19.10.eb -r
+eb libxc-4.3.4-CrayGNU-19.10.eb -r
+eb magma-2.5.2-CrayGNU-19.10-cuda-10.1-mkl.eb -r
 ```
 and then
 ```bash
