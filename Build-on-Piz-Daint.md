@@ -87,3 +87,12 @@ cd SIRIUS/build
 cmake ../ -DUSE_CUDA=1 -DGPU_MODEL='P100' -DCMAKE_INSTALL_PREFIX=$HOME/local -DUSE_MKL=1 -DBUILD_TESTS=1 -DUSE_MAGMA=1 -DCMAKE_BUILD_TYPE=Release -DCREATE_PYTHON_MODULE=1 -DUSE_SCALAPACK=1 -DUSE_ELPA=1 -DCREATE_FORTRAN_BINDINGS=1 -DSpFFT_DIR=$EBROOTSPFFT/lib/cmake/SpFFT
 make -j install
 ```
+## Build using EasyBuild
+You can also build SIRIUS with the following command:
+```bash
+eb SIRIUS-6.4.4-CrayGNU-19.10-cuda-10.1.eb -r
+```
+or
+```bash
+eb SIRIUS-6.4.4-CrayIntel-19.10-cuda-10.1.eb -r
+```
