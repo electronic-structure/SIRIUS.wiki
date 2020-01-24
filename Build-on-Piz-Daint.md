@@ -90,9 +90,10 @@ make -j install
 ## Build using EasyBuild
 You can also build SIRIUS with the following command:
 ```bash
+module load daint-gpu
+module load EasyBuild-custom/cscs
+# GNU programming environment
 eb SIRIUS-6.4.4-CrayGNU-19.10-cuda-10.1.eb -r
-```
-or
-```bash
+# Intel programming environment
 eb SIRIUS-6.4.4-CrayIntel-19.10-cuda-10.1.eb -r
 ```
