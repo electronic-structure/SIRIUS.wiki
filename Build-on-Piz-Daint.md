@@ -34,7 +34,15 @@ module unload cray-libsci
 module unload cray-libsci_acc
 module unload perftools-base
 ```
-
+Then you can configure and build SIRIUS with the following command:
+Then configure and build SIRIUS with the following command:
+```bash
+git clone --recursive https://github.com/electronic-structure/SIRIUS.git
+mkdir SIRIUS/build
+cd SIRIUS/build
+cmake ../ -DUSE_CUDA=1 -DGPU_MODEL='P100' -DCMAKE_INSTALL_PREFIX=$HOME/local -DUSE_MKL=1 -DBUILD_TESTS=1 -DUSE_MAGMA=1 -DCMAKE_BUILD_TYPE=Release -DCREATE_PYTHON_MODULE=1 -DUSE_SCALAPACK=1 -DCREATE_FORTRAN_BINDINGS=1 -DSpFFT_DIR=$EBROOTSPFFT/lib/cmake/SpFFT
+make -j install
+```
 
 
 ## Compile with Intel
