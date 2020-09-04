@@ -214,3 +214,51 @@ std::complex<double> BetaPsi;
 std::complex<double> Another_BetaPsi;
 ```
 
+We use clang-format utility to enforce the basic formatting style. The .clang-format config file in the source root folder has the following definitions:
+```
+---
+Language:        Cpp
+Standard:        Cpp11
+BreakBeforeBraces: 'Custom'
+# Control of individual brace wrapping cases
+BraceWrapping: {
+    AfterClass: 'true'
+    AfterControlStatement: 'false'
+    AfterEnum : 'true'
+    AfterFunction : 'true'
+    AfterNamespace : 'false'
+    AfterStruct : 'true'
+    AfterUnion : 'true'
+    BeforeCatch : 'false'
+    BeforeElse : 'false'
+    IndentBraces : 'false'
+}
+IndentCaseLabels: 'true'
+AccessModifierOffset: -2
+IndentWidth: 4
+ColumnLimit: 120
+UseTab: Never
+AllowShortFunctionsOnASingleLine: 'None'
+AllowShortIfStatementsOnASingleLine : 'false'
+AllowShortLoopsOnASingleLine: 'false'
+KeepEmptyLinesAtTheStartOfBlocks: 'true'
+AlwaysBreakTemplateDeclarations: 'Yes'
+PointerAlignment: Left
+AllowAllParametersOfDeclarationOnNextLine: 'true'
+AlignConsecutiveAssignments: 'true'
+AlignConsecutiveDeclarations: 'false'
+SortIncludes: 'false'
+BinPackParameters: 'true'
+BinPackArguments: 'true'
+MaxEmptyLinesToKeep: 1
+BreakConstructorInitializersBeforeComma: 'true'
+#BreakConstructorInitializersStyle: 'BeforeComma'
+ConstructorInitializerIndentWidth: 4
+Cpp11BracedListStyle: 'true'
+
+#AlwaysBreakAfterReturnType: None
+AlwaysBreakAfterReturnType: 'TopLevelDefinitions'
+
+...
+```
+ The script 'clang_format.x' takes one argument (input source file) and produces a formatted output file with extra .fmt extension. 
