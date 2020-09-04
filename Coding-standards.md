@@ -147,10 +147,12 @@ class A
   private:
     int lmax_;
   public:
+    /// Get lmax
     int lmax() const
     {
         return lmax_;
     }
+    /// Set lmax
     int lmax(int lmax__)
     {
         lmax_ = lmax__;
