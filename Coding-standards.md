@@ -156,7 +156,7 @@ class A
     int lmax(int lmax__)
     {
         lmax_ = lmax__;
-    return lmax_;
+        return lmax_;
     }
 };
 ```
