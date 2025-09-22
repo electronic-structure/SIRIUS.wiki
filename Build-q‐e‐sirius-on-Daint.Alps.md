@@ -2,7 +2,7 @@ We mostly follow the [CSCS guideline](https://docs.cscs.ch/software/sciapps/quan
 
 * Create and jump into working directory:
 ```bash
-mkdir qe-sirius-project && qe-sirius-project
+mkdir qe-sirius-project && cd qe-sirius-project
 ```
 * Clone source codes:
 ```bash
