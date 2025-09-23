@@ -11,7 +11,7 @@ git clone git@github.com:electronic-structure/q-e-sirius.git
 ```
 * Clone spack-0.23:
 ```bash
-git clone --branch v0.23 --depth 1 https://github.com/spack/spack.git
+git clone --branch releases/v0.23 --depth 1 https://github.com/spack/spack.git
 ```
 This is a recommended version because UENV for q-e-sirius is also based on v0.23. It is also recommended to keep separate versions of Spack for separate development projects to avoid any dependency conflicts.
 
