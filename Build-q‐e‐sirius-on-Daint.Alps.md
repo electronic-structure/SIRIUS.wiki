@@ -13,7 +13,7 @@ git clone git@github.com:electronic-structure/q-e-sirius.git
 ```bash
 git clone --branch releases/v0.23 --depth 1 https://github.com/spack/spack.git
 ```
-This is a recommended version because UENV for q-e-sirius is also based on v0.23. It is also recommended to keep separate versions of Spack for separate development projects to avoid any dependency conflicts.
+This is a recommended version because UENV for q-e-sirius is also based on v0.23. It is also recommended to keep separate versions of Spack for separate development projects to avoid any dependency conflicts. Also, don't forget to remove `~/.spack/` global config folder because it might conflict with the local environment setup. 
 
 * Pull the UENV image on Daint.Alps login nodes (this is done only once):
 ```bash 
