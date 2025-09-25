@@ -25,7 +25,7 @@ uenv start q-e-sirius/v1.0.1:v2
 source ~/qe-sirius-project/spack/share/spack/setup-env.sh
 export SPACK_USER_CONFIG_PATH=/user-environment/config
 ```
-* (Optionally) check that spack is eabled:
+* (Optionally) check that spack is enabled:
 ```bash
 spack find
 # this should list you the available packages found in the upstream
