@@ -82,6 +82,9 @@ spack -e . install
 The full installation tree will be located at `./.spack-env/view` and the binaries at `./.spack-env/view/bin`. Be aware that binaries linked to UENV must have it enabled before they can be run. The robust way to avoid forgetting this is to add `--uenv=prgenv-gnu/25.6:v2` to the srun command: `srun --uenv=prgenv-gnu/25.6:v2 ... `
 
 
+*** Older version of qe-sirius (before rebase on qe7.5)
+
+
 * Clone spack-0.23:
 ```bash
 git clone --branch releases/v0.23 --depth 1 https://github.com/spack/spack.git
