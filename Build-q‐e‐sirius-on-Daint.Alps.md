@@ -83,22 +83,22 @@ The full installation tree will be located at `./.spack-env/view` and the binari
 
 
 *** Older version of qe-sirius (before rebase on qe7.5)
-
+If you want to install a version of q-e-sirius prior to the rebase on qe7.5, follow the previous instructions with the following changes. 
 
 * Clone spack-0.23:
 ```bash
 git clone --branch releases/v0.23 --depth 1 https://github.com/spack/spack.git
 ```
-This is a recommended version because UENV for q-e-sirius is also based on v0.23. 
+This is the recommended version because UENV for q-e-sirius (before rebase on qe7.5) is also based on v0.23. 
 * Pull the UENV image on Daint.Alps login nodes (this is done only once):
 ```bash 
 uenv image pull q-e-sirius/v1.0.1:v2
 ```
-* Start the UENV and point Spack to use it as an upstream:
+* Start the UENV:
 ```bash
 uenv start q-e-sirius/v1.0.1:v2
 ```
-* Create spack environment file `spack.yaml` that describes the specifics of how to build `qe/sirius`:
+* The spack.yaml` to create the spack environment file will be:
 ```yaml
 # This is a Spack Environment file.
 #
@@ -134,5 +134,5 @@ spack:
 ```bash
 spack -e . install
 ```
-The full installation tree will be located at `./.spack-env/view` and the binaries at `./.spack-env/view/bin`. Be aware that binaries linked to UENV must have it enabled before they can be run. The robust way to avoid forgetting this is to add `--uenv=q-e-sirius/v1.0.1:v2` to the srun command: `srun --uenv=q-e-sirius/v1.0.1:v2 ... `
+To enable the binaries linked to this UENV add `--uenv=q-e-sirius/v1.0.1:v2` to the srun command: `srun --uenv=q-e-sirius/v1.0.1:v2 ... `
 
