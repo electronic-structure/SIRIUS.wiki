@@ -35,7 +35,7 @@ spack compiler list
 # -- gcc sles15-aarch64 -------------------------------------------
 # [e] gcc@14.2.0 [^] gcc@14.2.0
 ```
-* Create spack environment file `spack.yaml` that describes the specifics of how to build `qe/sirius`:
+* Create spack environment file `spack.yaml` that describes the specifics of how to build `qe/sirius` (substitute USERNAME with your daint username):
 ```yaml
 # This is a Spack Environment file.
 #
